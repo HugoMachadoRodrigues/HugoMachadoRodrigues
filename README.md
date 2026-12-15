@@ -76,6 +76,7 @@ I study how soils store and move water, and how to map that variability from the
       <a href="https://github.com/HugoMachadoRodrigues/GeoVersa"><img src="assets/logos/GeoVersa-hex-2.png" width="96" align="left" alt="GeoVersa logo"></a>
       <a href="https://github.com/HugoMachadoRodrigues/GeoVersa"><b>GeoVersa</b></a><br>
       <sub>Neural-network and random-forest prediction with <b>residual kriging</b> for digital soil mapping, with conformal prediction intervals.</sub><br><br>
+      <a href="https://hugomachadorodrigues.github.io/GeoVersa/"><img alt="Docs" src="https://img.shields.io/badge/docs-pkgdown-4a8c62?style=flat-square"></a>
       <a href="https://CRAN.R-project.org/package=GeoVersa"><img alt="CRAN" src="https://img.shields.io/cran/v/GeoVersa?style=flat-square&label=CRAN&color=2d5a3d"></a>
     </td>
     <td width="50%" valign="top">
