@@ -61,7 +61,7 @@ I study how soils store and move water, and how to map that variability from the
       <a href="https://CRAN.R-project.org/package=soilVAE"><b>soilVAE</b></a><br>
       <sub>Supervised <b>variational autoencoders</b> for regression with high-dimensional predictors such as soil reflectance spectra.</sub><br><br>
       <a href="https://CRAN.R-project.org/package=soilVAE"><img alt="CRAN" src="https://img.shields.io/cran/v/soilVAE?style=flat-square&label=CRAN&color=2d5a3d"></a>
-      <a href="https://cran.r-project.org/web/packages/soilVAE/soilVAE.pdf"><img alt="Manual" src="https://img.shields.io/badge/docs-manual-4a8c62?style=flat-square"></a>
+      <a href="https://hugomachadorodrigues.github.io/soilVAE/"><img alt="Docs" src="https://img.shields.io/badge/docs-pkgdown-4a8c62?style=flat-square"></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/HugoMachadoRodrigues/soilFlux"><img src="assets/logos/soilFlux-hex.png" width="96" align="left" alt="soilFlux logo"></a>
@@ -92,6 +92,7 @@ I study how soils store and move water, and how to map that variability from the
       <a href="https://github.com/HugoMachadoRodrigues/DroneBioR"><img src="assets/logos/DroneBioR-hex.png" width="96" align="left" alt="DroneBioR logo"></a>
       <a href="https://github.com/HugoMachadoRodrigues/DroneBioR"><b>DroneBioR</b></a><br>
       <sub>Reproducible <b>UAV biomass</b> workflows for multispectral imagery: indices, canopy height, field-calibrated models and reports.</sub><br><br>
+      <a href="https://hugomachadorodrigues.github.io/DroneBioR/"><img alt="Docs" src="https://img.shields.io/badge/docs-pkgdown-4a8c62?style=flat-square"></a>
       <a href="https://github.com/HugoMachadoRodrigues/DroneBioR/releases"><img alt="Release" src="https://img.shields.io/github/v/release/HugoMachadoRodrigues/DroneBioR?style=flat-square&label=release&color=8a5130"></a>
     </td>
     <td width="50%" valign="top">
