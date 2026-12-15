@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="800" viewBox="0 0 696 800" role="img" aria-label="fpcubeR logo">
+  <defs>
+    <clipPath id="hex"><polygon points="348,14 682,207 682,593 348,786 14,593 14,207"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f3554"/><stop offset=".55" stop-color="#2f7da8"/><stop offset="1" stop-color="#f2c47a"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fae4f"/><stop offset="1" stop-color="#1f5a2c"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14361f" stop-opacity="0"/><stop offset=".35" stop-color="#14361f" stop-opacity=".88"/><stop offset="1" stop-color="#0d2416"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9be07a"/><stop offset="1" stop-color="#4f9e45"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7a3a"/><stop offset="1" stop-color="#1c4a26"/></linearGradient>
+    <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8f4a"/><stop offset="1" stop-color="#255f31"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4"/><stop offset=".4" stop-color="#ffd46b" stop-opacity=".9"/><stop offset="1" stop-color="#ffd46b" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <g clip-path="url(#hex)">
+    <!-- sky -->
+    <rect width="696" height="800" fill="url(#sky)"/>
+    <circle cx="520" cy="300" r="120" fill="url(#sun)"/>
+    <!-- satellite -->
+    <g transform="translate(215 205) rotate(-18)">
+      <rect x="-60" y="-12" width="44" height="24" rx="3" fill="#cfe3f2" stroke="#0b2236" stroke-width="3"/>
+      <rect x="16" y="-12" width="44" height="24" rx="3" fill="#cfe3f2" stroke="#0b2236" stroke-width="3"/>
+      <path d="M-49 -12v24M-38 -12v24M-27 -12v24M27 -12v24M38 -12v24M49 -12v24" stroke="#0b2236" stroke-width="2"/>
+      <rect x="-16" y="-18" width="32" height="36" rx="5" fill="#f4f1ea" stroke="#0b2236" stroke-width="3"/>
+      <circle cx="0" cy="0" r="6" fill="#2f7da8"/>
+    </g>
+    <!-- scan beam -->
+    <polygon points="215,225 270,440 420,440" fill="#ffffff" opacity=".10"/>
+
+    <!-- pasture fields in perspective -->
+    <path d="M0 430 L696 430 L696 800 L0 800 Z" fill="url(#field)"/>
+    <g stroke="#e8f5d0" stroke-opacity=".55" stroke-width="2.5" fill="none">
+      <path d="M0 470 L696 462"/><path d="M0 525 L696 512"/><path d="M0 600 L696 585"/><path d="M0 700 L696 680"/>
+      <path d="M90 430 L-60 800"/><path d="M230 430 L150 800"/><path d="M348 430 L348 800"/><path d="M466 430 L546 800"/><path d="M606 430 L756 800"/>
+    </g>
+    <g fill="#9ccf5c" fill-opacity=".35">
+      <path d="M230 430 L348 430 L348 466 L218 470 Z"/><path d="M466 462 L606 460 L640 510 L490 512 Z"/>
+      <path d="M90 470 L218 470 L200 525 L60 525 Z"/>
+    </g>
+    <!-- cattle silhouettes -->
+    <g fill="#1d2a1a" opacity=".75">
+      <ellipse cx="560" cy="545" rx="17" ry="8"/><rect x="545" y="548" width="3" height="10"/><rect x="572" y="548" width="3" height="10"/><circle cx="578" cy="540" r="6"/>
+      <ellipse cx="130" cy="505" rx="13" ry="6"/><rect x="119" y="507" width="2.5" height="8"/><rect x="139" y="507" width="2.5" height="8"/><circle cx="144" cy="500" r="5"/>
+    </g>
+
+    <!-- data cube: stacked time slices -->
+    <g transform="translate(348 255)">
+      <g stroke="#0d2416" stroke-width="4" stroke-linejoin="round">
+        <polygon points="-120,70 0,130 0,250 -120,190" fill="#2a6b35"/>
+        <polygon points="120,70 0,130 0,250 120,190" fill="#3a8745"/>
+        <polygon points="0,10 120,70 0,130 -120,70" fill="url(#top)"/>
+      </g>
+      <!-- time-slice lines on faces -->
+      <g fill="none" stroke="#e8f5d0" stroke-opacity=".7" stroke-width="2.5">
+        <path d="M-120 100 L0 160 L120 100"/><path d="M-120 130 L0 190 L120 130"/><path d="M-120 160 L0 220 L120 160"/>
+      </g>
+      <!-- field grid on top -->
+      <g fill="none" stroke="#1f5a2c" stroke-opacity=".7" stroke-width="2">
+        <path d="M-60 40 L60 100"/><path d="M60 40 L-60 100"/>
+      </g>
+      <!-- NDVI time series on right face -->
+      <polyline points="12,232 30,205 46,214 62,170 78,182 94,150 110,165" fill="none" stroke="#ffd46b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#ffd46b"><circle cx="62" cy="170" r="5"/><circle cx="94" cy="150" r="5"/></g>
+      <!-- radar waves on left face -->
+      <g fill="none" stroke="#a9d8ff" stroke-width="3.5" stroke-linecap="round" opacity=".9">
+        <path d="M-95 150 q12 -14 0 -28"/><path d="M-80 158 q20 -22 0 -44"/><path d="M-65 166 q28 -30 0 -60"/>
+      </g>
+    </g>
+
+    <!-- name band -->
+    <rect x="0" y="520" width="696" height="280" fill="url(#band)"/>
+    <text x="348" y="630" text-anchor="middle" font-family="'Avenir Next','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="86" fill="#f4f1ea" letter-spacing="-1">fpcube<tspan fill="#9be07a">R</tspan></text>
+    <text x="348" y="676" text-anchor="middle" font-family="'Avenir Next','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" font-size="21" fill="#cfe8c0" letter-spacing="2.5">FLORIDA PASTURE CUBE</text>
+  </g>
+
+  <polygon points="348,14 682,207 682,593 348,786 14,593 14,207" fill="none" stroke="#14361f" stroke-width="22" stroke-linejoin="round"/>
+  <polygon points="348,30 668,215 668,585 348,770 28,585 28,215" fill="none" stroke="#9be07a" stroke-width="5" stroke-linejoin="round" opacity=".8"/>
+</svg>
