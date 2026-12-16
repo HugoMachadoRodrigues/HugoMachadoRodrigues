@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="800" viewBox="0 0 696 800" role="img" aria-label="PedoGen logo">
+  <!-- Four soil monoliths of a chronosequence, youngest on the left:
+       parent material slowly turns into a profile with a bleached E and a red clay-rich Bt. -->
+  <defs>
+    <clipPath id="hex"><polygon points="348,14 682,207 682,593 348,786 14,593 14,207"/></clipPath>
+    <clipPath id="c1"><rect x="166" y="196" width="72" height="330" rx="5"/></clipPath>
+    <clipPath id="c2"><rect x="262" y="196" width="72" height="330" rx="5"/></clipPath>
+    <clipPath id="c3"><rect x="358" y="196" width="72" height="330" rx="5"/></clipPath>
+    <clipPath id="c4"><rect x="454" y="196" width="72" height="330" rx="5"/></clipPath>
+    <!-- parent material with coarse fragments, shared by all four columns -->
+    <g id="cmat">
+      <rect x="0" y="196" width="72" height="330" fill="#C8B387"/>
+      <g fill="#A99269">
+        <ellipse cx="14" cy="236" rx="9" ry="6"/><ellipse cx="50" cy="262" rx="12" ry="7"/>
+        <ellipse cx="26" cy="300" rx="7" ry="5"/><ellipse cx="58" cy="330" rx="8" ry="6"/>
+        <ellipse cx="18" cy="362" rx="11" ry="7"/><ellipse cx="46" cy="396" rx="7" ry="5"/>
+        <ellipse cx="22" cy="430" rx="9" ry="6"/><ellipse cx="56" cy="458" rx="11" ry="7"/>
+        <ellipse cx="16" cy="492" rx="8" ry="5"/><ellipse cx="44" cy="512" rx="10" ry="6"/>
+      </g>
+      <g fill="#E2D3B0">
+        <ellipse cx="38" cy="222" rx="4" ry="3"/><ellipse cx="62" cy="286" rx="4" ry="3"/>
+        <ellipse cx="8" cy="330" rx="3" ry="2.5"/><ellipse cx="34" cy="448" rx="4" ry="3"/>
+      </g>
+    </g>
+  </defs>
+
+  <g clip-path="url(#hex)">
+    <rect width="696" height="800" fill="#2B1F16"/>
+    <g transform="translate(0 -46)">
+
+    <!-- land surface the columns were cut from -->
+    <path d="M0 196 H696" stroke="#6E5A45" stroke-width="2"/>
+    <g stroke="#8FAF5E" stroke-width="3" stroke-linecap="round">
+      <path d="M176 196v-8M186 196v-5M204 196v-9M222 196v-6"/>
+      <path d="M268 196v-11M280 196v-7M296 196v-13M312 196v-9M326 196v-12"/>
+      <path d="M364 196v-14M374 196v-9M388 196v-17M402 196v-11M416 196v-15M426 196v-8"/>
+      <path d="M460 196v-16M470 196v-11M482 196v-20M496 196v-13M508 196v-18M520 196v-10"/>
+    </g>
+
+    <!-- 1: weakly developed, thin A over parent material -->
+    <g clip-path="url(#c1)">
+      <use href="#cmat" x="166"/>
+      <path d="M160 190 H244 V216 Q224 222 204 214 T160 218 Z" fill="#4A3525"/>
+    </g>
+
+    <!-- 2: thicker A, brown Bw -->
+    <g clip-path="url(#c2)">
+      <use href="#cmat" x="262"/>
+      <path d="M256 190 H340 V306 Q318 314 296 304 T256 310 Z" fill="#87603A"/>
+      <path d="M256 190 H340 V238 Q320 246 298 236 T256 242 Z" fill="#3E2C1F"/>
+    </g>
+
+    <!-- 3: A, bleached E, red Bt -->
+    <g clip-path="url(#c3)">
+      <use href="#cmat" x="358"/>
+      <path d="M352 190 H436 V404 Q414 414 392 402 T352 408 Z" fill="#9E7A4E"/>
+      <path d="M352 190 H436 V378 Q412 388 390 376 T352 382 Z" fill="#9A4A24"/>
+      <path d="M352 190 H436 V272 Q414 280 394 270 T352 276 Z" fill="#B7A68A"/>
+      <path d="M352 190 H436 V244 Q416 252 394 242 T352 248 Z" fill="#35261B"/>
+    </g>
+
+    <!-- 4: deep, strongly developed: A, E, Bt1, redder Bt2 -->
+    <g clip-path="url(#c4)">
+      <use href="#cmat" x="454"/>
+      <path d="M448 190 H532 V478 Q510 488 488 476 T448 482 Z" fill="#B0582A"/>
+      <path d="M448 190 H532 V384 Q508 394 486 382 T448 388 Z" fill="#8E3F1E"/>
+      <path d="M448 190 H532 V284 Q510 292 490 282 T448 288 Z" fill="#C2B398"/>
+      <path d="M448 190 H532 V242 Q512 250 490 240 T448 246 Z" fill="#2F2118"/>
+      <!-- clay coatings in the Bt -->
+      <g fill="none" stroke="#C8714080" stroke-width="2">
+        <path d="M462 300v30M478 312v40M500 296v52M516 318v34M470 396v44M494 404v56M512 392v40"/>
+      </g>
+    </g>
+
+    <!-- monolith boards -->
+    <g fill="none" stroke="#1A120C" stroke-width="3">
+      <rect x="166" y="196" width="72" height="330" rx="5"/>
+      <rect x="262" y="196" width="72" height="330" rx="5"/>
+      <rect x="358" y="196" width="72" height="330" rx="5"/>
+      <rect x="454" y="196" width="72" height="330" rx="5"/>
+    </g>
+
+    <!-- time runs left to right -->
+    <path d="M166 552 H514" stroke="#C9A97A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M504 544 L520 552 L504 560" fill="none" stroke="#C9A97A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#C9A97A"><circle cx="202" cy="552" r="5"/><circle cx="298" cy="552" r="5"/><circle cx="394" cy="552" r="5"/><circle cx="490" cy="552" r="5"/></g>
+
+    </g>
+
+    <text x="348" y="604" text-anchor="middle" font-family="'Avenir Next','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="92" fill="#F1E6D2" letter-spacing="-1">PedoGen</text>
+    <text x="348" y="648" text-anchor="middle" font-family="'Avenir Next','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="500" font-size="26" fill="#CDB896" letter-spacing="1">differentiable soil formation</text>
+  </g>
+
+  <polygon points="348,14 682,207 682,593 348,786 14,593 14,207" fill="none" stroke="#8C510A" stroke-width="22" stroke-linejoin="round"/>
+  <polygon points="348,30 668,215 668,585 348,770 28,585 28,215" fill="none" stroke="#D9A066" stroke-width="4" stroke-linejoin="round" opacity=".7"/>
+</svg>

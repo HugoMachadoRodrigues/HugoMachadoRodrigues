@@ -103,6 +103,16 @@ I study how soils store and move water, and how to map that variability from the
       <a href="https://hugomachadorodrigues.github.io/fpcubeR/"><img alt="Docs" src="https://img.shields.io/badge/docs-pkgdown-4a8c62?style=flat-square"></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/HugoMachadoRodrigues/PedoGen"><img src="assets/logos/PedoGen-hex.png" width="96" align="left" alt="PedoGen logo"></a>
+      <a href="https://github.com/HugoMachadoRodrigues/PedoGen"><b>PedoGen</b></a><br>
+      <sub><b>Differentiable models of soil formation</b> written in torch: simulate how a profile develops over thousands of years, fit process rates to measured profiles and follow its classification through time with soilKey.</sub><br><br>
+      <a href="https://github.com/HugoMachadoRodrigues/PedoGen/releases"><img alt="Release" src="https://img.shields.io/github/v/release/HugoMachadoRodrigues/PedoGen?style=flat-square&label=release&color=8a5130"></a>
+      <a href="https://hugomachadorodrigues.github.io/PedoGen/"><img alt="Docs" src="https://img.shields.io/badge/docs-pkgdown-4a8c62?style=flat-square"></a>
+      <a href="https://doi.org/10.5281/zenodo.25297646"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25297646-1682D4?style=flat-square"></a>
+    </td>
+  </tr>
 </table>
 
 ## 🔬 Data and research code
